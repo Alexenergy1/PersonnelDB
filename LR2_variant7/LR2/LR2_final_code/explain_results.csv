@@ -1,0 +1,417 @@
+"stage","query_name","full_plan"
+"BEFORE","Q2","[
+    {
+        ""Plan"": {
+            ""Alias"": ""employee_test"",
+            ""Filter"": ""(hire_date = '2020-01-02'::date)"",
+            ""Disabled"": false,
+            ""Node Type"": ""Seq Scan"",
+            ""Plan Rows"": 50,
+            ""Plan Width"": 36,
+            ""Total Cost"": 2084.00,
+            ""Actual Rows"": 50.00,
+            ""Actual Loops"": 1,
+            ""Startup Cost"": 0.00,
+            ""Async Capable"": false,
+            ""Relation Name"": ""employee_test"",
+            ""Parallel Aware"": false,
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Actual Total Time"": 6.524,
+            ""Local Read Blocks"": 0,
+            ""Shared Hit Blocks"": 834,
+            ""Shared Read Blocks"": 0,
+            ""Actual Startup Time"": 0.059,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0,
+            ""Rows Removed by Filter"": 99950
+        },
+        ""Planning"": {
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Local Read Blocks"": 0,
+            ""Shared Hit Blocks"": 4,
+            ""Shared Read Blocks"": 0,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0
+        },
+        ""Triggers"": [
+        ],
+        ""Planning Time"": 0.663,
+        ""Execution Time"": 6.628
+    }
+]"
+"AFTER","Q2","[
+    {
+        ""Plan"": {
+            ""Alias"": ""employee_test"",
+            ""Filter"": ""(hire_date = '2020-01-02'::date)"",
+            ""Disabled"": false,
+            ""Node Type"": ""Seq Scan"",
+            ""Plan Rows"": 50,
+            ""Plan Width"": 36,
+            ""Total Cost"": 2084.00,
+            ""Actual Rows"": 50.00,
+            ""Actual Loops"": 1,
+            ""Startup Cost"": 0.00,
+            ""Async Capable"": false,
+            ""Relation Name"": ""employee_test"",
+            ""Parallel Aware"": false,
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Actual Total Time"": 12.378,
+            ""Local Read Blocks"": 0,
+            ""Shared Hit Blocks"": 834,
+            ""Shared Read Blocks"": 0,
+            ""Actual Startup Time"": 0.021,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0,
+            ""Rows Removed by Filter"": 99950
+        },
+        ""Planning"": {
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Local Read Blocks"": 0,
+            ""Shared Hit Blocks"": 19,
+            ""Shared Read Blocks"": 0,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0
+        },
+        ""Triggers"": [
+        ],
+        ""Planning Time"": 0.587,
+        ""Execution Time"": 12.411
+    }
+]"
+"BEFORE","Q3","[
+    {
+        ""Plan"": {
+            ""Alias"": ""employee_test"",
+            ""Filter"": ""((hire_date >= '2024-01-01'::date) AND (hire_date <= '2024-01-31'::date))"",
+            ""Disabled"": false,
+            ""Node Type"": ""Seq Scan"",
+            ""Plan Rows"": 1617,
+            ""Plan Width"": 36,
+            ""Total Cost"": 2334.00,
+            ""Actual Rows"": 1550.00,
+            ""Actual Loops"": 1,
+            ""Startup Cost"": 0.00,
+            ""Async Capable"": false,
+            ""Relation Name"": ""employee_test"",
+            ""Parallel Aware"": false,
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Actual Total Time"": 6.274,
+            ""Local Read Blocks"": 0,
+            ""Shared Hit Blocks"": 834,
+            ""Shared Read Blocks"": 0,
+            ""Actual Startup Time"": 0.140,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0,
+            ""Rows Removed by Filter"": 98450
+        },
+        ""Planning"": {
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Local Read Blocks"": 0,
+            ""Shared Hit Blocks"": 6,
+            ""Shared Read Blocks"": 0,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0
+        },
+        ""Triggers"": [
+        ],
+        ""Planning Time"": 0.149,
+        ""Execution Time"": 6.335
+    }
+]"
+"AFTER","Q3","[
+    {
+        ""Plan"": {
+            ""Alias"": ""employee_test"",
+            ""Filter"": ""((hire_date >= '2024-01-01'::date) AND (hire_date <= '2024-01-31'::date))"",
+            ""Disabled"": false,
+            ""Node Type"": ""Seq Scan"",
+            ""Plan Rows"": 1573,
+            ""Plan Width"": 36,
+            ""Total Cost"": 2334.00,
+            ""Actual Rows"": 1550.00,
+            ""Actual Loops"": 1,
+            ""Startup Cost"": 0.00,
+            ""Async Capable"": false,
+            ""Relation Name"": ""employee_test"",
+            ""Parallel Aware"": false,
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Actual Total Time"": 13.805,
+            ""Local Read Blocks"": 0,
+            ""Shared Hit Blocks"": 834,
+            ""Shared Read Blocks"": 0,
+            ""Actual Startup Time"": 0.231,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0,
+            ""Rows Removed by Filter"": 98450
+        },
+        ""Planning"": {
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Local Read Blocks"": 0,
+            ""Shared Hit Blocks"": 7,
+            ""Shared Read Blocks"": 0,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0
+        },
+        ""Triggers"": [
+        ],
+        ""Planning Time"": 0.182,
+        ""Execution Time"": 13.910
+    }
+]"
+"BEFORE","Q4","[
+    {
+        ""Plan"": {
+            ""Alias"": ""employee_test"",
+            ""Filter"": ""(to_tsvector('simple'::regconfig, (full_name)::text) @@ '''50000'''::tsquery)"",
+            ""Disabled"": false,
+            ""Node Type"": ""Seq Scan"",
+            ""Plan Rows"": 500,
+            ""Plan Width"": 36,
+            ""Total Cost"": 27084.00,
+            ""Actual Rows"": 1.00,
+            ""Actual Loops"": 1,
+            ""Startup Cost"": 0.00,
+            ""Async Capable"": false,
+            ""Relation Name"": ""employee_test"",
+            ""Parallel Aware"": false,
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Actual Total Time"": 192.061,
+            ""Local Read Blocks"": 0,
+            ""Shared Hit Blocks"": 834,
+            ""Shared Read Blocks"": 0,
+            ""Actual Startup Time"": 114.712,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0,
+            ""Rows Removed by Filter"": 99999
+        },
+        ""Planning"": {
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Local Read Blocks"": 0,
+            ""Shared Hit Blocks"": 0,
+            ""Shared Read Blocks"": 0,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0
+        },
+        ""Triggers"": [
+        ],
+        ""Planning Time"": 0.106,
+        ""Execution Time"": 192.078
+    }
+]"
+"AFTER","Q4","[
+    {
+        ""Plan"": {
+            ""Alias"": ""employee_test"",
+            ""Plans"": [
+                {
+                    ""Disabled"": false,
+                    ""Node Type"": ""Bitmap Index Scan"",
+                    ""Plan Rows"": 500,
+                    ""Index Cond"": ""(to_tsvector('simple'::regconfig, (full_name)::text) @@ '''50000'''::tsquery)"",
+                    ""Index Name"": ""idx_lr2_employee_gin"",
+                    ""Plan Width"": 0,
+                    ""Total Cost"": 19.59,
+                    ""Actual Rows"": 1.00,
+                    ""Actual Loops"": 1,
+                    ""Startup Cost"": 0.00,
+                    ""Async Capable"": false,
+                    ""Index Searches"": 1,
+                    ""Parallel Aware"": false,
+                    ""Local Hit Blocks"": 0,
+                    ""Temp Read Blocks"": 0,
+                    ""Actual Total Time"": 0.016,
+                    ""Local Read Blocks"": 0,
+                    ""Shared Hit Blocks"": 4,
+                    ""Shared Read Blocks"": 0,
+                    ""Actual Startup Time"": 0.015,
+                    ""Parent Relationship"": ""Outer"",
+                    ""Temp Written Blocks"": 0,
+                    ""Local Dirtied Blocks"": 0,
+                    ""Local Written Blocks"": 0,
+                    ""Shared Dirtied Blocks"": 0,
+                    ""Shared Written Blocks"": 0
+                }
+            ],
+            ""Disabled"": false,
+            ""Node Type"": ""Bitmap Heap Scan"",
+            ""Plan Rows"": 500,
+            ""Plan Width"": 36,
+            ""Total Cost"": 906.22,
+            ""Actual Rows"": 1.00,
+            ""Actual Loops"": 1,
+            ""Recheck Cond"": ""(to_tsvector('simple'::regconfig, (full_name)::text) @@ '''50000'''::tsquery)"",
+            ""Startup Cost"": 19.71,
+            ""Async Capable"": false,
+            ""Relation Name"": ""employee_test"",
+            ""Parallel Aware"": false,
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Actual Total Time"": 0.036,
+            ""Exact Heap Blocks"": 1,
+            ""Local Read Blocks"": 0,
+            ""Lossy Heap Blocks"": 0,
+            ""Shared Hit Blocks"": 5,
+            ""Shared Read Blocks"": 0,
+            ""Actual Startup Time"": 0.035,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0,
+            ""Rows Removed by Index Recheck"": 0
+        },
+        ""Planning"": {
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Local Read Blocks"": 0,
+            ""Shared Hit Blocks"": 4,
+            ""Shared Read Blocks"": 0,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0
+        },
+        ""Triggers"": [
+        ],
+        ""Planning Time"": 0.194,
+        ""Execution Time"": 0.067
+    }
+]"
+"BEFORE","Q5","[
+    {
+        ""Plan"": {
+            ""Alias"": ""employee_test"",
+            ""Filter"": ""(to_tsvector('simple'::regconfig, (full_name)::text) @@ '''employee'''::tsquery)"",
+            ""Disabled"": false,
+            ""Node Type"": ""Seq Scan"",
+            ""Plan Rows"": 500,
+            ""Plan Width"": 36,
+            ""Total Cost"": 27084.00,
+            ""Actual Rows"": 100000.00,
+            ""Actual Loops"": 1,
+            ""Startup Cost"": 0.00,
+            ""Async Capable"": false,
+            ""Relation Name"": ""employee_test"",
+            ""Parallel Aware"": false,
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Actual Total Time"": 179.151,
+            ""Local Read Blocks"": 0,
+            ""Shared Hit Blocks"": 834,
+            ""Shared Read Blocks"": 0,
+            ""Actual Startup Time"": 0.032,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0,
+            ""Rows Removed by Filter"": 0
+        },
+        ""Planning"": {
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Local Read Blocks"": 0,
+            ""Shared Hit Blocks"": 0,
+            ""Shared Read Blocks"": 0,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0
+        },
+        ""Triggers"": [
+        ],
+        ""Planning Time"": 0.147,
+        ""Execution Time"": 183.528
+    }
+]"
+"AFTER","Q5","[
+    {
+        ""Plan"": {
+            ""Alias"": ""employee_test"",
+            ""Filter"": ""(to_tsvector('simple'::regconfig, (full_name)::text) @@ '''employee'''::tsquery)"",
+            ""Disabled"": false,
+            ""Node Type"": ""Seq Scan"",
+            ""Plan Rows"": 100000,
+            ""Plan Width"": 36,
+            ""Total Cost"": 27084.00,
+            ""Actual Rows"": 100000.00,
+            ""Actual Loops"": 1,
+            ""Startup Cost"": 0.00,
+            ""Async Capable"": false,
+            ""Relation Name"": ""employee_test"",
+            ""Parallel Aware"": false,
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Actual Total Time"": 223.919,
+            ""Local Read Blocks"": 0,
+            ""Shared Hit Blocks"": 834,
+            ""Shared Read Blocks"": 0,
+            ""Actual Startup Time"": 0.027,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0,
+            ""Rows Removed by Filter"": 0
+        },
+        ""Planning"": {
+            ""Local Hit Blocks"": 0,
+            ""Temp Read Blocks"": 0,
+            ""Local Read Blocks"": 0,
+            ""Shared Hit Blocks"": 1,
+            ""Shared Read Blocks"": 0,
+            ""Temp Written Blocks"": 0,
+            ""Local Dirtied Blocks"": 0,
+            ""Local Written Blocks"": 0,
+            ""Shared Dirtied Blocks"": 0,
+            ""Shared Written Blocks"": 0
+        },
+        ""Triggers"": [
+        ],
+        ""Planning Time"": 0.120,
+        ""Execution Time"": 229.445
+    }
+]"
